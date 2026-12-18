@@ -1,0 +1,14 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build outputs
+/dist/
+/build/pyinstaller/
+/build/FastBackup/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log
