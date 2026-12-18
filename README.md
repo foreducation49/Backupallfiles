@@ -2,12 +2,22 @@
 
 FastBackup is a simple Windows desktop app for backing up selected files and folders into a .7z or .zip archive.
 
+## Download (Windows)
+
+**Installer (recommended, click-to-install):**  
+https://github.com/foreducation49/Backupallfiles/releases/latest/download/FastBackup-Setup.exe
+
+**Portable ZIP (no install):**  
+https://github.com/foreducation49/Backupallfiles/releases/latest/download/FastBackup-win64-portable.zip
+
+All releases: https://github.com/foreducation49/Backupallfiles/releases
+
 ## What it includes
 - Clean desktop UI (profile-based backups, clear options, progress + activity log)
 - Custom FastBackup app icon (EXE/window/installer shortcuts)
 - One-click profile saving (reuse the same backup setup later)
 - Fast compression with **7-Zip** when installed (automatic fallback to built-in ZIP)
-- Windows installer script (Inno Setup) for a proper install/uninstall experience
+- Windows installer (Start Menu shortcut, optional desktop shortcut, uninstaller)
 
 ## Run from source (development)
 
@@ -50,7 +60,7 @@ This creates a normal Windows installer (Start Menu shortcut, optional desktop s
    - Open uild\installer.iss in Inno Setup Compiler and click **Build**, or run:
 
 `powershell
-& "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "build\installer.iss"
+& "C:\Users\Adminstrator\AppData\Local\Programs\Inno Setup 6\ISCC.exe" "build\installer.iss"
 `
 
 Output:
@@ -66,3 +76,4 @@ ode_modules, caches, temp files)
 - **ZIP**: most compatible (opens natively in Windows)
 - **7z**: usually faster and smaller, but requires 7-Zip to create/extract
 - RAR creation is not included (licensing/tooling). Use 7z instead.
+- If Windows SmartScreen appears (unsigned app), click **More info** -> **Run anyway**.
